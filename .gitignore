@@ -1,0 +1,6 @@
+.env
+__pycache__/
+Spotify.txt
+*.exe
+*.zip
+.venv/
